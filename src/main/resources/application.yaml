@@ -1,8 +1,16 @@
 spring:
   application:
     name: ai-code-creator-backend
+  # 数据库
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/ai_code_creator?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&allowMultiQueries=true&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  # 端口
 server:
   port: 8123
+  # 上下文路径
   servlet:
     context-path: /api
 # springdoc-openapi
@@ -15,3 +23,4 @@ knife4j:
   enable: true
   setting:
     language: zh_cn
+
